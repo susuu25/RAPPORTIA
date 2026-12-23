@@ -1,13 +1,13 @@
 # RAPPORTIA
 
 ## 👥 Grupo 3 Rappportia
-- Intregrantes: Felipe Mussato Rodrigues, Hudson Araujo Barreiro, Kauan de Carlo Merida, Pedro Santos Menezes de Jesus, Susana Correia Garcia, Vitória Colussi dos Santos
+- Integrantes: Felipe Mussato Rodrigues, Hudson Araujo Barreiro, Kauan de Carlo Merida, Pedro Santos Menezes de Jesus, Susana Correia Garcia, Vitória Colussi dos Santos
 
-## [tcc jogável](https://drive.google.com/file/d/1P1rujhL34vLyKFIvm3Dk5r_-361C1Ou8/view?usp=sharing)
-## [tcc editável](https://drive.google.com/file/d/19Z30YmwkHOYX7QR2pzXZ_A6gS-Uy_bKF/view?usp=sharing)
+## [TCC jogável](https://drive.google.com/file/d/1P1rujhL34vLyKFIvm3Dk5r_-361C1Ou8/view?usp=sharing)
+## [TCC editável](https://drive.google.com/file/d/19Z30YmwkHOYX7QR2pzXZ_A6gS-Uy_bKF/view?usp=sharing)
   
 
-repositório TCC do curso de programação de jogos digitais
+Repositório TCC do curso de programação de jogos digitais
 Sumário - Home GDD - Template - Objetivo - Para quem é destinado - Estrutura do Documento - Como Utilizar
 
 <h3>Sumário</h3>
